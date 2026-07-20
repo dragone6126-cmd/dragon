@@ -478,7 +478,7 @@ socket.on('gg_cl', () => {
 
     // 2. Insert the new round into the database
     const [result] =  await connection.query(
-      `INSERT IGNOREINTO color_rounds (period_number, status, betting_open_at, created_at, updated_at) 
+      `INSERT IGNORE INTO color_rounds (period_number, status, betting_open_at, created_at, updated_at) 
        VALUES (?, 'betting_open', NOW(), NOW(), NOW())`,
       [periodNumber]
     );
