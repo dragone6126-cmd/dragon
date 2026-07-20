@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">DT CL Pridictor</string>
+    <string name="title_activity_main">DT CL Pridictor</string>
+    <string name="package_name">com.both.predict</string>
+    <string name="custom_url_scheme">com.both.predict</string>
+</resources>
