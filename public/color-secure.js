@@ -440,7 +440,7 @@ tbody.innerHTML = html;
 
   // Connect to the socket with token for authentication
 // Hardcode your Render URL + the namespace
-const socket = io("https://dragon-8h4d.onrender.com/api/color", {
+const socket = io("https://dragon-8h4d.onrender.com/color", {
   transports: ["websocket"], // Required for more stable mobile connections
   auth: {
     token: token
