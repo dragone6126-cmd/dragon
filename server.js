@@ -116,7 +116,7 @@ const io = new Server(server, {
     origin: [
       "http://localhost",
       "capacitor://localhost",
-      "http://localhost:10000" // Your Render URL
+      "https://dragon-8h4d.onrender.com/api" // Your Render URL
     ],
     methods: ['GET', 'POST'],
     credentials: true

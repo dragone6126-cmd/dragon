@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>TERMINAL: COLOR_V2</title>
     <!-- FIX 1: Load library from the actual server URL -->
-    <script src="http://localhost:10000/socket.io/socket.io.js"></script>
+    <script src="https://dragon-8h4d.onrender.com/api/socket.io/socket.io.js"></script>
     <style>
         /* Mobile-First Hacker Styles */
         body { 
@@ -164,7 +164,7 @@
 
     <script>
         // FIX 2: Use FULL URL with the /color namespace
-        const socket = io("http://localhost:10000/color", {
+        const socket = io("https://dragon-8h4d.onrender.com/api/color", {
             transports: ["websocket"]
         });
 

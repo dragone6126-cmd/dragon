@@ -8,7 +8,7 @@
 //   : window.location.origin + '/api';
 
 // api.js - Update the BASE_URL
-const BASE_URL = 'https://http://localhost:10000/api';
+const BASE_URL = 'https://https://dragon-8h4d.onrender.com/api/api';
 
 
 // Dynamic Loading Spinner Injector
